@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Verification - Sing His Word</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #f9f9f9 0%, #e6f0ff 100%);
+            color: #333;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 100%;
+            width: 100%;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #4a52b3 0%, #3a428a 100%);
+            color: white;
+            padding: 25px 20px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 5px;
+        }
+        
+        .header p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 30px 20px;
+            text-align: center;
+        }
+        
+        .success-icon {
+            font-size: 4rem;
+            color: #4CAF50;
+            margin-bottom: 20px;
+        }
+        
+        .message {
+            margin-bottom: 25px;
+        }
+        
+        .message h2 {
+            color: #4a52b3;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .message p {
+            font-size: 1rem;
+            color: #555;
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+        
+        .bible-verse {
+            background: #f8f9fa;
+            border-left: 5px solid #4a52b3;
+            padding: 20px;
+            margin: 25px 0;
+            text-align: center;
+            border-radius: 5px;
+        }
+        
+        .verse-text {
+            font-style: italic;
+            font-size: 1.1rem;
+            color: #4a52b3;
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+        
+        .verse-reference {
+            font-weight: 600;
+            color: #666;
+        }
+        
+        .footer {
+            background: #f1f3f9;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            font-size: 0.85rem;
+        }
+        
+        .footer p {
+            margin-bottom: 8px;
+        }
+        
+        .support-email {
+            color: #4a52b3;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        
+        @media (min-width: 768px) {
+            .container {
+                max-width: 500px;
+            }
+            
+            .header {
+                padding: 30px;
+            }
+            
+            .header h1 {
+                font-size: 2.2rem;
+            }
+            
+            .content {
+                padding: 40px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .header {
+                padding: 20px 15px;
+            }
+            
+            .header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .content {
+                padding: 25px 15px;
+            }
+            
+            .message h2 {
+                font-size: 1.3rem;
+            }
+            
+            .verse-text {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Sing His Word</h1>
+            <p>Email Verification</p>
+        </div>
+        
+        <div class="content">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            
+            <div class="message">
+                <h2>Email Verified Successfully!</h2>
+                <p>Your email address has been verified and your account is now active.</p>
+                <p>Please continue in the app to sign in using your email and password.</p>
+            </div>
+            
+            <div class="bible-verse">
+                <p class="verse">"Let everything that has breath praise the Lord. Praise the Lord."</p>
+                <p class="reference">Psalm 150:6</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>© 2025 All rights reserved by MYF North</p>
+        </div>
+    </div>
+</body>
+</html>
